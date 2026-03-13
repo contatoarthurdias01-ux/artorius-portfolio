@@ -19,7 +19,7 @@ interface VideoItem {
 const VIDEOS: VideoItem[] = [
   {
     id: 1,
-    title: "mikkjeanne",
+    title: "@mikkjeanne",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/p9H_TNtzMGM/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/p9H_TNtzMGM",
@@ -27,7 +27,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 2,
-    title: "mikkjeanne",
+    title: "@mikkjeanne",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/fgKGEv0rM7g/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/fgKGEv0rM7g",
@@ -35,7 +35,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 3,
-    title: "foggedftw2",
+    title: "@foggedftw2",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/JaodxbCKMcQ/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/JaodxbCKMcQ",
@@ -43,7 +43,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 4,
-    title: "foggedftw2",
+    title: "@foggedftw2",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/Tp62eJcGU5Q/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/Tp62eJcGU5Q",
@@ -51,7 +51,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 5,
-    title: "foggedftw2",
+    title: "@foggedftw2",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/JfS_ZnaApA4/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/JfS_ZnaApA4",
@@ -59,10 +59,10 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 6,
-    title: "mikkjeanne",
+    title: "@mikkjeanne",
     type: "Shorts",
-    thumbnail: "https://img.youtube.com/vi/p9H_TNtzMGM/hqdefault.jpg",
-    url: "https://www.youtube.com/shorts/p9H_TNtzMGM",
+    thumbnail: "https://img.youtube.com/vi/2P9r-HyHw4Y/maxresdefault.jpg",
+    url: "https://www.youtube.com/shorts/2P9r-HyHw4Y",
     embedId: "p9H_TNtzMGM"
   },
   {
