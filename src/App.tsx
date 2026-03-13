@@ -19,7 +19,7 @@ interface VideoItem {
 const VIDEOS: VideoItem[] = [
   {
     id: 1,
-    title: "Gaming Short 01",
+    title: "mikkjeanne",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/p9H_TNtzMGM/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/p9H_TNtzMGM",
@@ -27,7 +27,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 2,
-    title: "Gaming Short 02",
+    title: "mikkjeanne",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/fgKGEv0rM7g/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/fgKGEv0rM7g",
@@ -35,7 +35,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 3,
-    title: "Gaming Short 03",
+    title: "foggedftw2",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/JaodxbCKMcQ/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/JaodxbCKMcQ",
@@ -43,7 +43,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 4,
-    title: "Gaming Short 04",
+    title: "foggedftw2",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/Tp62eJcGU5Q/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/Tp62eJcGU5Q",
@@ -51,7 +51,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 5,
-    title: "Gaming Short 05",
+    title: "foggedftw2",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/JfS_ZnaApA4/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/JfS_ZnaApA4",
@@ -59,7 +59,7 @@ const VIDEOS: VideoItem[] = [
   },
   {
     id: 6,
-    title: "Gaming Short 06",
+    title: "mikkjeanne",
     type: "Shorts",
     thumbnail: "https://img.youtube.com/vi/p9H_TNtzMGM/hqdefault.jpg",
     url: "https://www.youtube.com/shorts/p9H_TNtzMGM",
